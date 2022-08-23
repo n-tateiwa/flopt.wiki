@@ -1,5 +1,7 @@
 Welcome to the flopt wiki!
 
-- versioin0.2
-  - [func](https://github.com/flab-coder/flopt/wiki/v0.2-func)
-  - [tsp](https://github.com/flab-coder/flopt/wiki/v0.2-tsp)
+- version 0.5.3 (Aug 23, 2022)
+  - [func dataset](https://github.com/flab-coder/flopt/wiki/v0.5.3-func)
+- version 0.2
+  - [func dataset](https://github.com/flab-coder/flopt/wiki/v0.2-func)
+  - [tsp dataset](https://github.com/flab-coder/flopt/wiki/v0.2-tsp)
